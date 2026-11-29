@@ -37,12 +37,5 @@
   <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
 </div>
 
-###
-
-<div data-importer="music" align="center">
-  <a href="https://open.spotify.com/user/Alejandro_xD">
-    <img src="https://spotify-recently-played-readme.vercel.app/api?user=Alejandro_xD&count=5" alt="Spotify recently played"  />
-  </a>
-</div>
 
 ###
