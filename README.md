@@ -1,4 +1,4 @@
-<h2 data-importer="text" align="left">Hi 👋! My name is Alejandro, i from Brasil </h2>
+<h2 data-importer="text" align="left">Hi 👋! My name is Alejandro, i from Brazil </h2>
 
 ###
 
